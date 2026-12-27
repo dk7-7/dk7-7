@@ -13,7 +13,6 @@
 ### 👨‍💻 About Me
 
 - 🎓 Third-year B.Tech student in AI & Data Science at Sri Krishna College of Technology, Coimbatore (expected 2028)
-- 💼 Full Stack Developer Intern at Webnox Technologies (Oct–Nov 2026)
 - 🤖 I build full-stack applications and agentic AI workflows
 - ⚙️ I automate processes with n8n and Blue Prism
 
