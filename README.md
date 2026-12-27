@@ -34,7 +34,3 @@
 <div align="center">
   <img width="600" src="https://streak-stats.demolab.com?user=dk7-7&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </div>
-
-<div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=dk7-7&theme=tokyo-night&hide_border=true" alt="Contribution activity graph" />
-</div>
