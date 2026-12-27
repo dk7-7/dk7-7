@@ -32,12 +32,7 @@
 ### 📊 GitHub Activity & Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=dk7-7&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://streak-stats.demolab.com?user=dk7-7&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dk7-7&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img width="600" src="https://streak-stats.demolab.com?user=dk7-7&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </div>
 
 <div align="center">
